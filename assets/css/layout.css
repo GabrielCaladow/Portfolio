@@ -154,11 +154,7 @@
 
 /* ---------- Sobre e Além do Código ---------- */
 
-/* Títulos centralizados; o texto longo fica alinhado à esquerda, porque parágrafo centralizado cansa a leitura. */
-.about-title {
-  text-align: center;
-}
-
+/* O bloco de texto fica no centro da página; as linhas, alinhadas à esquerda, porque parágrafo centralizado cansa a leitura. */
 .about-text {
   display: grid;
   gap: 14px;
