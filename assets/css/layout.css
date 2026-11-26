@@ -154,10 +154,16 @@
 
 /* ---------- Sobre e Além do Código ---------- */
 
+/* Títulos centralizados; o texto longo fica alinhado à esquerda, porque parágrafo centralizado cansa a leitura. */
+.about-title {
+  text-align: center;
+}
+
 .about-text {
   display: grid;
   gap: 14px;
   max-width: 68ch;
+  margin-inline: auto;
   font-size: 1.075rem;
 }
 

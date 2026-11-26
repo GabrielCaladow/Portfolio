@@ -209,6 +209,7 @@
 .button {
   display: inline-flex;
   align-items: center;
+  gap: 8px;
   height: 44px;
   padding: 0 20px;
   border: 1.5px solid var(--color-text);
@@ -217,6 +218,13 @@
   font-weight: 600;
   text-decoration: none;
   transition: transform 0.25s, box-shadow 0.25s, background-color 0.25s;
+}
+
+/* O canal usa o vermelho do YouTube, para ser reconhecido de longe. Branco sobre esse vermelho passa de 4,5:1. */
+.button-youtube {
+  border-color: #e60028;
+  background: #e60028;
+  color: #fff;
 }
 
 .button:hover,
@@ -538,6 +546,25 @@
 
 /* ---------- Além do Código: canal do YouTube ---------- */
 
+.about-subtitle {
+  margin: 48px 0 18px;
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  letter-spacing: -0.03em;
+  text-align: center;
+}
+
+/* O objetivo em destaque: um bloco só, com o filete coral da marca. */
+.about-goal {
+  max-width: 68ch;
+  margin-inline: auto;
+  padding: 22px 26px;
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 1.075rem;
+}
+
 .beyond-title {
   margin-top: 64px;
   font-size: clamp(1.5rem, 3.5vw, 2rem);
@@ -551,7 +578,6 @@
 }
 
 .channel-card {
-  position: relative;
   max-width: 760px;
   margin: 0 auto 24px;
   padding: 30px 32px;
@@ -560,30 +586,10 @@
   background: var(--color-surface);
 }
 
-.channel-badge {
-  position: absolute;
-  top: 18px;
-  right: 18px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 11px;
-  border-radius: 999px;
-  background: var(--color-text);
-  color: var(--color-bg);
-  font-size: 0.75rem;
-  font-weight: 700;
-}
-
-.channel-badge .icon {
-  color: var(--color-accent);
-}
-
 .channel-head {
   display: flex;
   align-items: center;
   gap: 18px;
-  padding-right: 120px;
 }
 
 .channel-logo {
@@ -620,20 +626,8 @@
   font-size: 0.95rem;
 }
 
-.channel-status {
-  width: fit-content;
-  margin: 22px auto;
-  padding: 5px 14px;
-  border-radius: 999px;
-  /* 10% e não mais: acima disso o texto coral perde o contraste mínimo de 4,5:1. */
-  background: rgb(255 106 61 / 10%);
-  color: var(--color-accent-text);
-  font-size: 0.85rem;
-  font-weight: 700;
-}
-
 .channel-topics-label {
-  margin-bottom: 8px;
+  margin: 22px 0 8px;
   font-size: 0.8rem;
 }
 
@@ -678,12 +672,11 @@
 
 @media (max-width: 560px) {
   .channel-card {
-    padding: 56px 20px 22px;
+    padding: 22px 20px;
   }
 
   .channel-head {
     flex-direction: column;
-    padding-right: 0;
     text-align: center;
   }
 }
@@ -733,14 +726,15 @@
   font-size: 0.925rem;
 }
 
-.games {
+/* Linha de ícones embaixo do texto dos cards de Além do Código. */
+.icon-row {
   display: flex;
   justify-content: center;
   gap: 8px;
   margin-top: 14px;
 }
 
-.games li {
+.icon-row li {
   display: grid;
   place-items: center;
   width: 38px;
@@ -749,29 +743,6 @@
   background: var(--color-text);
   color: var(--color-bg);
   font-size: 19px;
-}
-
-.films {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 6px;
-  margin-top: 14px;
-}
-
-.films li {
-  padding: 4px 10px;
-  border: 1px solid var(--color-line);
-  border-radius: 999px;
-  background: var(--color-bg);
-  font-size: 0.75rem;
-  font-weight: 600;
-}
-
-.films .film-favorite {
-  border-color: var(--color-text);
-  background: var(--color-text);
-  color: var(--color-bg);
 }
 
 /* ---------- Posts, vídeos e eventos ---------- */
@@ -787,10 +758,6 @@
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 28px;
-}
-
-.feed-actions .button {
-  gap: 8px;
 }
 
 .feed-subtitle {
