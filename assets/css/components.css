@@ -227,6 +227,13 @@
   color: #fff;
 }
 
+/* Degradê nas cores do Instagram, só nos tons escuros: o branco passa de 4,5:1 nos dois extremos. */
+.button-instagram {
+  border-color: #c1307f;
+  background: linear-gradient(45deg, #d62976, #962fbf);
+  color: #fff;
+}
+
 .button:hover,
 .button:focus-visible {
   transform: translateY(-2px);
@@ -409,8 +416,9 @@
 .tool-github { --brand: #181717; }
 .tool-typescript { --brand: #3178c6; }
 .tool-arduino { --brand: #00878f; }
-.tool-claude { --brand: #d97757; }
 .tool-obsidian { --brand: #7c3aed; }
+/* O verde oficial do Supabase (#3ecf8e) fica fraco sobre o cream; este é o tom escuro da marca. */
+.tool-supabase { --brand: #249361; }
 
 :root[data-theme="dark"] .tool-github {
   --brand: var(--cream);
@@ -453,7 +461,17 @@
   height: 72px;
 }
 
-.project-cover-larryking { background: #1f2a5c; }
+/* Logo do cliente no lugar do ícone; o fundo é o preto do próprio app da LarryKing. */
+/* Absoluta para a altura em % valer sobre a capa, sem a imagem esticar o card. */
+.project-cover-logo {
+  position: absolute;
+  inset: 0;
+  width: auto;
+  height: 62%;
+  margin: auto;
+}
+
+.project-cover-larryking { background: #0d0d0d; }
 .project-cover-streetlight { background: #24405a; }
 .project-cover-brain { background: #3a2463; }
 .project-cover-portfolio { background: #00004d; }
