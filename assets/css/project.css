@@ -168,6 +168,36 @@
   color: var(--color-muted);
 }
 
+/* Linha do tempo: datas em coral sobre uma linha fina, no mesmo estilo de documento. */
+.case-content .case-timeline {
+  display: grid;
+  gap: 16px;
+  margin-top: 12px;
+  list-style: none;
+  padding-left: 20px;
+  border-left: 2px solid var(--color-line);
+}
+
+.case-content .case-timeline li {
+  padding-left: 0;
+  color: var(--color-text);
+}
+
+.case-content .case-timeline li::before {
+  left: -27px;
+  top: 0.35em;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.case-timeline time {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-accent-text);
+}
+
 .case-note {
   padding: 14px 18px;
   border: 1px dashed var(--color-line);
