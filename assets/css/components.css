@@ -56,28 +56,12 @@
   opacity: 1;
 }
 
-/* Nome do ícone ao passar o mouse; o link atual já mostra o nome na pílula. */
-.nav-link::after {
-  content: attr(data-tooltip);
-  position: absolute;
-  top: calc(100% + 10px);
-  left: 50%;
-  padding: 4px 10px;
-  border-radius: 8px;
-  background: var(--color-text);
-  color: var(--color-bg);
-  font-size: 0.75rem;
-  white-space: nowrap;
-  pointer-events: none;
-  opacity: 0;
-  transform: translate(-50%, -4px);
-  transition: opacity 0.2s, transform 0.2s;
-}
-
-.nav-link:not([aria-current]):hover::after,
-.nav-link:not([aria-current]):focus-visible::after {
+/* No hover ou no foco pelo teclado, qualquer link abre o nome, como o link da seção atual. */
+.nav-link:hover .nav-label,
+.nav-link:focus-visible .nav-label {
+  max-width: 100px;
+  margin-left: 8px;
   opacity: 1;
-  transform: translate(-50%, 0);
 }
 
 /* ---------- Ações do header: tema e contato ---------- */
@@ -150,7 +134,9 @@
   }
 
   /* No celular não cabe o rótulo aberto: a seção atual fica marcada só pela pílula e pelo ícone coral. */
-  .nav-link[aria-current="location"] .nav-label {
+  .nav-link[aria-current="location"] .nav-label,
+  .nav-link:hover .nav-label,
+  .nav-link:focus-visible .nav-label {
     max-width: 0;
     margin-left: 0;
     opacity: 0;
@@ -384,12 +370,13 @@
 }
 
 /* Cada ferramenta aparece como o seu logo oficial: o quadrado na cor da marca (--brand)
-   e o ícone na cor que a marca usa por cima (--on). */
+   e o ícone na cor que a marca usa por cima (--on).
+   O padding de 21px faz o quadrado ter 80px com o ícone de 38px no meio. */
 .tool {
-  display: grid;
-  place-items: center;
-  width: 80px;
+  display: flex;
+  align-items: center;
   height: 80px;
+  padding: 0 21px;
   border-radius: 22px;
   background: var(--brand);
   color: var(--on, #fff);
@@ -400,6 +387,24 @@
 .tool:hover {
   transform: translateY(-6px);
   box-shadow: 0 14px 28px rgb(0 0 128 / 18%);
+}
+
+/* No hover, o quadrado vira pílula: o nome abre ao lado do ícone, como no menu do header. */
+.tool-name {
+  max-width: 0;
+  margin-left: 0;
+  overflow: hidden;
+  opacity: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: max-width 0.4s ease-out, margin-left 0.4s ease-out, opacity 0.25s;
+}
+
+.tool:hover .tool-name {
+  max-width: 160px;
+  margin-left: 10px;
+  opacity: 1;
 }
 
 .tool-python { --brand: #3776ab; }
