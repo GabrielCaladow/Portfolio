@@ -1,5 +1,7 @@
-// Tela de abertura "Gabriel Calado." — só na primeira visita, só com JavaScript
+// Tela de abertura "Gabriel Calado." — uma vez por aba, só com JavaScript
 // e só para quem não pediu menos movimento no sistema.
+// O sessionStorage vale enquanto a aba está aberta: some no F5 e na volta dos cases,
+// e aparece de novo quando a pessoa abre o portfólio numa aba nova.
 // Roda no <head> sem defer: esconde a página antes do primeiro desenho, para ela não piscar.
 (() => {
   const KEY = "intro-seen";
@@ -8,7 +10,7 @@
 
   let seen = true;
   try {
-    seen = localStorage.getItem(KEY) === "1";
+    seen = sessionStorage.getItem(KEY) === "1";
   } catch {
     // Sem acesso ao armazenamento: melhor não mostrar do que mostrar toda vez.
   }
@@ -53,9 +55,9 @@
       screen.remove();
       clearTimeout(safety);
       try {
-        localStorage.setItem(KEY, "1");
+        sessionStorage.setItem(KEY, "1");
       } catch {
-        // Sem armazenamento, a abertura pode aparecer de novo na próxima visita.
+        // Sem armazenamento, a abertura pode aparecer de novo no próximo carregamento.
       }
     });
   }

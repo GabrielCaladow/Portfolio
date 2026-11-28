@@ -370,13 +370,13 @@
 }
 
 /* Cada ferramenta aparece como o seu logo oficial: o quadrado na cor da marca (--brand)
-   e o ícone na cor que a marca usa por cima (--on).
-   O padding de 21px faz o quadrado ter 80px com o ícone de 38px no meio. */
+   e o ícone na cor que a marca usa por cima (--on). */
 .tool {
-  display: flex;
-  align-items: center;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 80px;
   height: 80px;
-  padding: 0 21px;
   border-radius: 22px;
   background: var(--brand);
   color: var(--on, #fff);
@@ -384,26 +384,31 @@
   transition: transform 0.25s, box-shadow 0.25s;
 }
 
+.tool .icon {
+  transition: transform 0.25s;
+}
+
 .tool:hover {
   transform: translateY(-6px);
   box-shadow: 0 14px 28px rgb(0 0 128 / 18%);
 }
 
-/* No hover, o quadrado vira pílula: o nome abre ao lado do ícone, como no menu do header. */
+/* No hover, o ícone sobe e diminui, e o nome aparece embaixo, dentro do próprio quadrado. */
 .tool-name {
-  max-width: 0;
-  margin-left: 0;
-  overflow: hidden;
-  opacity: 0;
-  font-size: 1rem;
+  position: absolute;
+  bottom: 9px;
+  font-size: 0.65rem;
   font-weight: 700;
   white-space: nowrap;
-  transition: max-width 0.4s ease-out, margin-left 0.4s ease-out, opacity 0.25s;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.tool:hover .icon {
+  transform: translateY(-9px) scale(0.8);
 }
 
 .tool:hover .tool-name {
-  max-width: 160px;
-  margin-left: 10px;
   opacity: 1;
 }
 
