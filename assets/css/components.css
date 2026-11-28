@@ -383,45 +383,43 @@
   }
 }
 
+/* Cada ferramenta aparece como o seu logo oficial: o quadrado na cor da marca (--brand)
+   e o ícone na cor que a marca usa por cima (--on). */
 .tool {
   display: grid;
   place-items: center;
   width: 80px;
   height: 80px;
-  border: 1px solid var(--color-line);
   border-radius: 22px;
-  background: var(--color-surface);
-  color: var(--color-text);
+  background: var(--brand);
+  color: var(--on, #fff);
   font-size: 38px;
-  opacity: 0.7;
-  transition: transform 0.25s, opacity 0.25s, color 0.25s, box-shadow 0.25s;
+  transition: transform 0.25s, box-shadow 0.25s;
 }
 
 .tool:hover {
-  color: var(--brand);
-  opacity: 1;
   transform: translateY(-6px);
-  box-shadow: 0 14px 28px rgb(0 0 128 / 14%);
+  box-shadow: 0 14px 28px rgb(0 0 128 / 18%);
 }
 
 .tool-python { --brand: #3776ab; }
-/* A cor oficial do C (#a8b9cc) some sobre o cream; este tom mais escuro da mesma família aparece. */
-.tool-c { --brand: #5c6f8c; }
-.tool-javascript { --brand: #e8c600; }
+.tool-c { --brand: #a8b9cc; --on: var(--navy); }
+.tool-javascript { --brand: #f7df1e; --on: #000; }
 .tool-html { --brand: #e34f26; }
 .tool-css { --brand: #1572b6; }
-.tool-react { --brand: #2bb3d9; }
+.tool-react { --brand: #61dafb; --on: #20232a; }
 .tool-vite { --brand: #646cff; }
+.tool-supabase { --brand: #3ecf8e; --on: #1c1c1c; }
 .tool-git { --brand: #f05032; }
 .tool-github { --brand: #181717; }
 .tool-typescript { --brand: #3178c6; }
 .tool-arduino { --brand: #00878f; }
 .tool-obsidian { --brand: #7c3aed; }
-/* O verde oficial do Supabase (#3ecf8e) fica fraco sobre o cream; este é o tom escuro da marca. */
-.tool-supabase { --brand: #249361; }
 
+/* No tema escuro, o preto do GitHub sumiria no navy: o quadrado vira cream. */
 :root[data-theme="dark"] .tool-github {
   --brand: var(--cream);
+  --on: #181717;
 }
 
 /* ---------- Projetos ---------- */
