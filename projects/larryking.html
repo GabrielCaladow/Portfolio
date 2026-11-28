@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <title>Controle de estoque da LarryKing · Gabriel Calado</title>
-  <meta name="description" content="Case: sistema de controle de estoque que Gabriel Calado construiu com IA para a LarryKing usar num evento.">
+  <title>Sistema de vendas da LarryKing · Gabriel Calado</title>
+  <meta name="description" content="Case: sistema de vendas e estoque que Gabriel Calado construiu com IA para a LarryKing usar numa feira.">
   <meta name="author" content="Gabriel Calado">
   <!-- Prévia do link no LinkedIn e em outras redes (Open Graph). A imagem precisa de endereço completo. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gabriel Calado">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://gabrielcalado.netlify.app/projects/larryking.html">
-  <meta property="og:title" content="Controle de estoque da LarryKing · Gabriel Calado">
-  <meta property="og:description" content="Case: sistema de controle de estoque que Gabriel Calado construiu com IA para a LarryKing usar num evento.">
+  <meta property="og:title" content="Sistema de vendas da LarryKing · Gabriel Calado">
+  <meta property="og:description" content="Case: sistema de vendas e estoque que Gabriel Calado construiu com IA para a LarryKing usar numa feira.">
   <meta property="og:image" content="https://gabrielcalado.netlify.app/assets/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -27,6 +27,7 @@
   <link rel="stylesheet" href="../assets/css/components.css">
   <link rel="stylesheet" href="../assets/css/project.css">
   <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/count.js" data-goatcounter="https://gabrielcalado.goatcounter.com/count" async></script>
   <script type="module" src="../assets/js/main.js"></script>
 </head>
 <body>
@@ -40,12 +41,12 @@
       </a>
       <nav aria-label="Seções do portfólio">
         <ul class="nav-list">
-          <li><a class="nav-link" href="../index.html#inicio" data-tooltip="Início"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#home"></use></svg><span class="nav-label">Início</span></a></li>
-          <li><a class="nav-link" href="../index.html#projetos" data-tooltip="Projetos"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#grid"></use></svg><span class="nav-label">Projetos</span></a></li>
-          <li><a class="nav-link" href="../index.html#sobre" data-tooltip="Sobre"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#user"></use></svg><span class="nav-label">Sobre</span></a></li>
-          <li><a class="nav-link" href="../index.html#novidades" data-tooltip="Novidades"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#activity"></use></svg><span class="nav-label">Novidades</span></a></li>
-          <li><a class="nav-link" href="../index.html#eventos" data-tooltip="Eventos"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#calendar"></use></svg><span class="nav-label">Eventos</span></a></li>
-          <li><a class="nav-link" href="../index.html#contato" data-tooltip="Contato"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#mail"></use></svg><span class="nav-label">Contato</span></a></li>
+          <li><a class="nav-link" href="../index.html#inicio"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#home"></use></svg><span class="nav-label">Início</span></a></li>
+          <li><a class="nav-link" href="../index.html#projetos"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#grid"></use></svg><span class="nav-label">Projetos</span></a></li>
+          <li><a class="nav-link" href="../index.html#sobre"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#user"></use></svg><span class="nav-label">Sobre</span></a></li>
+          <li><a class="nav-link" href="../index.html#novidades"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#activity"></use></svg><span class="nav-label">Novidades</span></a></li>
+          <li><a class="nav-link" href="../index.html#eventos"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#calendar"></use></svg><span class="nav-label">Eventos</span></a></li>
+          <li><a class="nav-link" href="../index.html#contato"><svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#mail"></use></svg><span class="nav-label">Contato</span></a></li>
         </ul>
       </nav>
       <div class="header-actions">
@@ -64,17 +65,24 @@
   <main id="conteudo" class="case">
     <a class="case-back" href="../index.html#projetos">← Voltar aos projetos</a>
 
-    <p class="pill">Case de 2026</p>
-    <h1 class="case-title">Controle de estoque da <span class="highlight">LarryKing</span></h1>
+    <p class="pill">Ótica</p>
+    <h1 class="case-title">Sistema de vendas da <span class="highlight">LarryKing</span></h1>
 
-    <ul class="case-tools" aria-label="Ferramentas usadas">
-      <li><svg class="icon" role="img" aria-label="Claude"><use href="../assets/icons/sprite.svg#claude"></use></svg></li>
-      <li><svg class="icon" role="img" aria-label="JavaScript"><use href="../assets/icons/sprite.svg#javascript"></use></svg></li>
-    </ul>
+    <div class="case-meta">
+      <ul class="case-tools" aria-label="Ferramentas usadas">
+        <li><svg class="icon" role="img" aria-label="React"><use href="../assets/icons/sprite.svg#react"></use></svg></li>
+        <li><svg class="icon" role="img" aria-label="Supabase"><use href="../assets/icons/sprite.svg#supabase"></use></svg></li>
+        <li><svg class="icon" role="img" aria-label="JavaScript"><use href="../assets/icons/sprite.svg#javascript"></use></svg></li>
+      </ul>
+      <a class="button button-instagram" data-goatcounter-click="case-larryking-instagram" data-goatcounter-title="Instagram da LarryKing" href="https://www.instagram.com/oticalarryking/" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#instagram"></use></svg>
+        Conheça a LarryKing
+      </a>
+    </div>
 
     <div class="case-banner">
       <div class="project-cover project-cover-larryking">
-        <svg class="project-cover-icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#grid"></use></svg>
+        <img class="project-cover-logo" src="../assets/img/projects/larryking/logo.webp" width="480" height="614" alt="Logo da LarryKing">
       </div>
     </div>
 
@@ -89,19 +97,44 @@
       <div class="case-content">
         <section id="problema" aria-labelledby="problema-titulo">
           <h2 id="problema-titulo">O problema</h2>
-          <p>A LarryKing precisava controlar o estoque durante um evento: saber o que tinha, o que saiu e o que estava acabando, enquanto tudo acontecia.</p>
+          <p>Faltavam 12 dias para um evento em Gramado, e a equipe precisava de controle financeiro e de estoque de forma eficiente.</p>
         </section>
 
         <section id="solucao" aria-labelledby="solucao-titulo">
           <h2 id="solucao-titulo">O que eu fiz</h2>
-          <p>Construí um sistema de controle de estoque para a equipe usar no evento. Fiz rápido, com o Claude Code, para ficar pronto a tempo.</p>
-          <p>O código não é aberto: ele foi feito às pressas e ainda não está organizado do jeito que eu gostaria de mostrar.</p>
+          <p>Através de reuniões e acompanhamento pelo whatsapp com a equipe, identifiquei as necessidades e desenvolvi o sistema com a cara da marca, juntando necessidades e funcionalidades de acordo com as demandas e com a mão da equipe.</p>
         </section>
 
         <section id="resultado" aria-labelledby="resultado-titulo">
           <h2 id="resultado-titulo">Resultado</h2>
-          <p>O sistema ajudou a empresa a controlar o estoque no evento.</p>
-          <p class="case-note">Em breve: os números do evento e prints do sistema.</p>
+          <ul class="case-gallery" aria-label="Telas do sistema">
+            <li>
+              <figure>
+                <img src="../assets/img/projects/larryking/catalogo.webp" width="780" height="1688" loading="lazy" alt="Tela de vendas no celular: botões de cadastrar, editar e lançamento, abas de óculos e outros, filtros por linha e cartões de produtos com preço e estoque.">
+                <figcaption>Catálogo com estoque</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../assets/img/projects/larryking/venda.webp" width="780" height="1688" loading="lazy" alt="Formulário de venda de um óculos: preço, quantidade, forma de pagamento e dados opcionais do cliente.">
+                <figcaption>Registro de venda</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../assets/img/projects/larryking/historico.webp" width="780" height="1688" loading="lazy" alt="Histórico com vendas, lançamentos e encomendas em ordem cronológica, cada tipo com uma cor e botões de estornar ou desfazer.">
+                <figcaption>Histórico com estorno</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../assets/img/projects/larryking/painel.webp" width="780" height="1688" loading="lazy" alt="Painel do administrador com o faturamento total, o ranking dos vendedores e o valor das encomendas por categoria.">
+                <figcaption>Painel do administrador</figcaption>
+              </figure>
+            </li>
+          </ul>
+          <p class="case-note">As telas usam dados fictícios.</p>
+          <p class="case-note">Em breve: os números do evento.</p>
         </section>
 
         <section id="aprendizado" aria-labelledby="aprendizado-titulo">
