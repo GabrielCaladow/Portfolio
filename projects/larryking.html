@@ -91,6 +91,7 @@
         <a href="#problema">O problema</a>
         <a href="#solucao">O que eu fiz</a>
         <a href="#linha-do-tempo">Linha do tempo</a>
+        <a href="#decisoes">Decisões técnicas</a>
         <a href="#resultado">Resultado</a>
         <a href="#aprendizado">O que aprendi</a>
       </nav>
@@ -113,6 +114,13 @@
             <li><time datetime="2026-09-13">13/09</time>Entrega: correções, app instalável no celular (PWA) e deploy.</li>
             <li><time datetime="2026-09-20">20 e 21/09</time>Ajustes pedidos pela equipe: comprovante em imagem, venda com vários itens e dados do cliente.</li>
           </ol>
+        </section>
+
+        <section id="decisoes" aria-labelledby="decisoes-titulo">
+          <h2 id="decisoes-titulo">Decisões técnicas</h2>
+          <p><strong>Catálogo grande sem travar.</strong> O catálogo de encomenda tinha cerca de 500 óculos. Ele carrega de 24 em 24 itens, e a busca acontece no banco, não no navegador.</p>
+          <p><strong>App instalável, sem dados velhos.</strong> O sistema é um PWA: o vendedor instala no celular e recebe um aviso quando sai uma versão nova. O cache guarda só a interface. Estoque e preço sempre vêm do banco, porque um preço desatualizado causaria uma venda errada.</p>
+          <p><strong>Estoque ao vivo.</strong> Quando um vendedor vende, a quantidade muda na tela dos outros, pelo Supabase Realtime. Um debounce evita recarregar várias vezes quando duas vendas chegam juntas.</p>
         </section>
 
         <section id="resultado" aria-labelledby="resultado-titulo">
