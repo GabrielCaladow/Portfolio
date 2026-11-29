@@ -103,15 +103,7 @@
 
         <section id="solucao" aria-labelledby="solucao-titulo">
           <h2 id="solucao-titulo">O que eu fiz</h2>
-          <p>Construí uma aplicação web sob medida, com a identidade visual do bar: um catálogo de bebidas com estoque por unidade, compras em lotes, vendas, um extrato de caixa com entradas e saídas, o controle do que cada sócio tem a receber ou a pagar e o registro de despesas por evento. Tudo fica atrás de login, com tema claro e escuro.</p>
-        </section>
-
-        <section id="decisoes" aria-labelledby="decisoes-titulo">
-          <h2 id="decisoes-titulo">Decisões técnicas</h2>
-          <p><strong>Next.js com TypeScript e CSS Modules.</strong> Cada componente tem o seu arquivo de estilo, isolado dos outros, para uma tela nunca quebrar o visual de outra.</p>
-          <p><strong>Uma requisição por página.</strong> Cada tela busca tudo o que precisa numa única função do Postgres (RPC), em vez de várias chamadas separadas ao Supabase.</p>
-          <p><strong>Custo calculado no banco.</strong> O estoque e o custo médio ponderado de cada bebida saem de views do Postgres, a partir dos lotes de compra e das vendas, e não de conta feita na tela.</p>
-          <p><strong>Acesso só com login.</strong> As tabelas são protegidas por Row Level Security, e a sessão é conferida a cada navegação, validando a assinatura do token sem uma chamada extra ao servidor.</p>
+          <p>Construí uma aplicação web sob medida, com a identidade visual do bar: um catálogo de bebidas com estoque por unidade, compras de lotes, vendas, um extrato de caixa com entradas e saídas, o controle financeiro com registro de despesas por evento. Todos esses serviços transformados em um software feito sob medida.</p>
         </section>
 
         <section id="resultado" aria-labelledby="resultado-titulo">
@@ -147,7 +139,10 @@
 
         <section id="aprendizado" aria-labelledby="aprendizado-titulo">
           <h2 id="aprendizado-titulo">O que aprendi</h2>
-          <p class="case-note">Em breve: o que aprendi construindo o sistema do WakeBar.</p>
+          <p><strong>Sair da planilha sem mudar o jeito do cliente.</strong> O dono já pensava em "registrar a bebida e ver o estoque". O sistema ficou mais profissional, mas manteve essa lógica, e por isso ele não precisou reaprender o próprio negócio.</p>
+          <p><strong>Banco de dados de verdade.</strong> Eu tinha pouca experiência com banco, e aqui aprendi a deixar as regras no Postgres: views para o estoque e o custo médio, funções para cada tela e permissões por usuário logado.</p>
+          <p><strong>Requisito muda no meio do caminho.</strong> As contas de receita e lucro ainda não estavam fechadas com o cliente. Por isso deixei esses cálculos num arquivo só, para mudar a regra sem mexer na tela.</p>
+          <p><strong>Escopo em etapas.</strong> Comecei só pelo estoque e pelo caixa, e os eventos e a sociedade entraram depois, quando o básico já funcionava.</p>
         </section>
       </div>
     </div>
