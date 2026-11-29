@@ -203,6 +203,30 @@
   color: var(--color-accent-text);
 }
 
+.case-content h3 {
+  margin: 28px 0 8px;
+  font-size: 1.1rem;
+}
+
+/* Árvore de pastas: texto puro, com rolagem lateral no celular. */
+.case-tree {
+  overflow-x: auto;
+  margin-top: 8px;
+  padding: 16px 18px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.case-content .case-tree code {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: inherit;
+}
+
 /* Termos técnicos no meio do texto: mesma altura da letra, em pílula discreta. */
 .case-content code {
   padding: 0.1em 0.45em;

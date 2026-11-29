@@ -97,25 +97,64 @@
         </section>
 
         <section id="solucao" aria-labelledby="solucao-titulo">
-          <h2 id="solucao-titulo">O que eu fiz</h2>
-          <p>Planejei tudo antes de escrever código e construí o site seção por seção:</p>
+          <h2 id="solucao-titulo">Planejamento</h2>
           <ul>
-            <li><strong>Interações leves:</strong> o header vira pílula e o menu acompanha a seção com <code>IntersectionObserver</code>; a faixa de ferramentas calcula o próprio loop e pausa quando sai da tela.</li>
-            <li><strong>Planejado com IA:</strong> o design, as decisões e o registro de cada dia ficaram no meu segundo cérebro, com a IA como parceira de projeto.</li>
+            <li><strong>Pesquisa:</strong> Pesquisa de UX para entender melhor as necessidades do usuário e criar uma experiência mais intuitiva. Além de estudar oque empresas e recrutadores querem ver em um perfil profissional.</li>
+            <li><strong>Palheta de cores:</strong> Sempre gostei muito de azul e branco, mas adaptei para incluir tons difíceis de esquecer, disso saiu o navy, cream e coral.</li>
+            <li><strong>Design:</strong> Esse site foi pensado para ser responsivo e acessível, com uma estrutura de conteúdo clara e uma navegação simples, peguei referências de profissionais que admiro e adaptei ao meu estilo.</li>
           </ul>
         </section>
 
         <section id="decisoes" aria-labelledby="decisoes-titulo">
           <h2 id="decisoes-titulo">Decisões técnicas</h2>
-          <p><strong>Sem framework e sem dependências.</strong> Só HTML, CSS e JavaScript, sem etapa de build: o navegador lê os arquivos como eles estão. Cada comportamento tem o seu módulo de JavaScript, e as cores e medidas ficam num arquivo de tokens.</p>
-          <p><strong>Segurança por padrão.</strong> Uma política de segurança de conteúdo (CSP) que só aceita scripts e estilos do próprio site, sem nada escrito dentro do HTML, e cabeçalhos de segurança configurados no Netlify. A foto também foi publicada sem metadados.</p>
-          <p><strong>Conteúdo que se atualiza sozinho.</strong> Posts, eventos e vídeos vêm de arquivos JSON. Uma GitHub Action roda todo dia, lê o feed do meu canal no YouTube e publica os vídeos novos; os eventos chegam do meu segundo cérebro. O site confere cada item antes de mostrar e nunca insere texto como HTML.</p>
-          <p><strong>Visitas sem cookies.</strong> O GoatCounter conta as visitas e os cliques de contato sem cookies e sem banner, e o script fica no próprio repositório para a CSP continuar fechada.</p>
+          <p><strong>Sem framework e sem dependências.</strong> Só HTML, CSS e JavaScript, sem etapa de build: o navegador lê os arquivos como eles estão. Cada comportamento tem o seu módulo de JavaScript.</p>
+          <p><strong>Segurança:</strong> Uma política de segurança de conteúdo (CSP) que só aceita scripts e estilos do próprio site, sem nada escrito dentro do HTML, e cabeçalhos de segurança configurados no Netlify. A foto também foi publicada sem metadados.</p>
+          <p><strong>Conteúdo que se atualiza sozinho.</strong> Posts, eventos e vídeos vêm de arquivos JSON. Uma GitHub Action roda todo dia, lê o feed do meu canal no YouTube e publica os vídeos novos; os eventos chegam do meu segundo cérebro e tudo é controlado por ele.</p>
         </section>
 
         <section id="resultado" aria-labelledby="resultado-titulo">
           <h2 id="resultado-titulo">Resultado</h2>
-          <p>O site que você está vendo. O código inteiro está aberto no GitHub.</p>
+          <p>O site que você está vendo, com o código inteiro aberto no GitHub.</p>
+
+          <h3>Arquitetura</h3>
+          <pre class="case-tree"><code>portfolio/
+├── index.html              página principal
+├── projects/               uma página por case
+├── obrigado.html · 404.html
+├── assets/
+│   ├── css/                tokens, base, layout, componentes e cases
+│   ├── js/                 um módulo por comportamento
+│   ├── data/               posts, eventos e vídeos em JSON
+│   ├── icons/sprite.svg    todos os ícones num arquivo só
+│   ├── fonts/              fonte Geist, servida pelo próprio site
+│   └── img/
+├── scripts/update-videos.mjs
+├── .github/workflows/      a rotina diária dos vídeos
+└── _headers                CSP e cabeçalhos de segurança do Netlify</code></pre>
+          <p>O conteúdo chega ao site por três caminhos:</p>
+          <ul>
+            <li><strong>Código:</strong> eu edito, faço commit e push na <code>main</code>, e o Netlify publica.</li>
+            <li><strong>Vídeos:</strong> uma GitHub Action roda todo dia às 06:00, lê o feed do canal, atualiza o <code>videos.json</code> e faz o commit sozinha.</li>
+            <li><strong>Eventos:</strong> eu aceito a sugestão na Central do meu segundo cérebro, e o plugin faz o commit só do <code>events.json</code>.</li>
+          </ul>
+
+          <h3>Provas técnicas</h3>
+          <p>Nota A+ no Mozilla Observatory, com 12 de 12 testes de segurança e nenhum cookie, e 0 erros no validador do W3C nas 7 páginas, conferidos em 29/11/2026.</p>
+          <ul class="case-gallery case-gallery-wide" aria-label="Provas técnicas">
+            <li>
+              <figure>
+                <img src="../assets/img/projects/portfolio/observatory.webp" width="1440" height="900" loading="lazy" alt="Relatório do Mozilla HTTP Observatory para gabrielcalado.netlify.app: nota A+, 120 de 100 pontos e 12 de 12 testes, com a política de segurança de conteúdo aprovada e nenhum cookie.">
+                <figcaption>Mozilla Observatory: A+</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../assets/img/projects/portfolio/actions.webp" width="1440" height="900" loading="lazy" alt="Página do GitHub Actions do repositório com quatro execuções bem-sucedidas da rotina Atualizar vídeos do YouTube.">
+                <figcaption>GitHub Actions: a rotina diária dos vídeos</figcaption>
+              </figure>
+            </li>
+          </ul>
+
           <p><a class="button button-primary" data-goatcounter-click="case-portfolio-github" data-goatcounter-title="Código do portfólio" href="https://github.com/GabrielCaladow/Portfolio" target="_blank" rel="noopener noreferrer">Ver o código no GitHub</a></p>
         </section>
 
