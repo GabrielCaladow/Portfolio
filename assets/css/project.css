@@ -168,6 +168,11 @@
   color: var(--color-muted);
 }
 
+/* Prints horizontais (telas de computador): duas colunas em vez de quatro. */
+.case-gallery-wide {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
 /* Linha do tempo: datas em coral sobre uma linha fina, no mesmo estilo de documento. */
 .case-content .case-timeline {
   display: grid;

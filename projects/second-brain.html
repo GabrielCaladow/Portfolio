@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <title>Segundo cérebro com IA · Gabriel Calado</title>
+  <title>Meu segundo cérebro · Gabriel Calado</title>
   <meta name="description" content="Case: como Gabriel Calado usa IA todo dia num segundo cérebro no Obsidian, com plugin próprio e assistente agendado.">
   <meta name="author" content="Gabriel Calado">
   <!-- Prévia do link no LinkedIn e em outras redes (Open Graph). A imagem precisa de endereço completo. -->
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="Gabriel Calado">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://gabrielcalado.netlify.app/projects/second-brain.html">
-  <meta property="og:title" content="Segundo cérebro com IA · Gabriel Calado">
+  <meta property="og:title" content="Meu segundo cérebro · Gabriel Calado">
   <meta property="og:description" content="Case: como Gabriel Calado usa IA todo dia num segundo cérebro no Obsidian, com plugin próprio e assistente agendado.">
   <meta property="og:image" content="https://gabrielcalado.netlify.app/assets/img/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -65,14 +65,16 @@
   <main id="conteudo" class="case">
     <a class="case-back" href="../index.html#projetos">← Voltar aos projetos</a>
 
-    <p class="pill">Uso diário de IA</p>
-    <h1 class="case-title">Segundo cérebro <span class="highlight">com IA</span></h1>
+    <p class="pill">Produtividade com IA</p>
+    <h1 class="case-title">Meu <span class="highlight">segundo cérebro</span></h1>
 
-    <ul class="case-tools" aria-label="Ferramentas usadas">
-      <li><svg class="icon" role="img" aria-label="Obsidian"><use href="../assets/icons/sprite.svg#obsidian"></use></svg></li>
-      <li><svg class="icon" role="img" aria-label="TypeScript"><use href="../assets/icons/sprite.svg#typescript"></use></svg></li>
-      <li><svg class="icon" role="img" aria-label="Git"><use href="../assets/icons/sprite.svg#git"></use></svg></li>
-    </ul>
+    <div class="case-meta">
+      <ul class="case-tools" aria-label="Ferramentas usadas">
+        <li><svg class="icon" role="img" aria-label="Obsidian"><use href="../assets/icons/sprite.svg#obsidian"></use></svg></li>
+        <li><svg class="icon" role="img" aria-label="TypeScript"><use href="../assets/icons/sprite.svg#typescript"></use></svg></li>
+        <li><svg class="icon" role="img" aria-label="Git"><use href="../assets/icons/sprite.svg#git"></use></svg></li>
+      </ul>
+    </div>
 
     <div class="case-banner">
       <div class="project-cover project-cover-brain">
@@ -82,40 +84,83 @@
 
     <div class="case-body">
       <nav class="case-toc" aria-label="Partes do case">
-        <a href="#problema">O problema</a>
-        <a href="#solucao">O que eu fiz</a>
+        <a href="#o-que-e">O que é</a>
+        <a href="#ia">A vantagem da IA</a>
+        <a href="#erro">O meu erro</a>
+        <a href="#montagem">Como montei o meu</a>
         <a href="#resultado">Resultado</a>
+        <a href="#portfolio">Este portfólio</a>
         <a href="#aprendizado">O que aprendi</a>
       </nav>
 
       <div class="case-content">
-        <section id="problema" aria-labelledby="problema-titulo">
-          <h2 id="problema-titulo">O problema</h2>
-          <p>Muita gente monta um "segundo cérebro" com IA copiando o de outra pessoa. Fica bonito, mas a pessoa não sabe o que tem lá dentro nem o que a IA fez sozinha.</p>
-          <p>Eu queria o contrário: um sistema em que eu continuo pensando, e a IA trabalha a meu favor.</p>
+        <section id="o-que-e" aria-labelledby="o-que-e-titulo">
+          <h2 id="o-que-e-titulo">O que é o segundo cérebro</h2>
+          <p>É um lugar fora da cabeça para guardar ideias, estudos e projetos de um jeito que facilita voltar a eles. A base é o <strong>Zettelkasten</strong>, a "caixa de fichas" do sociólogo Niklas Luhmann: cada ficha tem uma só ideia e links para outras fichas. O valor está nas ligações, que com o tempo geram ideias que nenhuma ficha tinha sozinha.</p>
+          <p>No Obsidian, cada nota é um arquivo Markdown, e os links <code>[[assim]]</code> fazem o papel das fichas. Para organizar os projetos, uso o método PARA (Projetos, Áreas, Recursos e Arquivo), de <a href="https://www.buildingasecondbrain.com/" target="_blank" rel="noopener noreferrer">Tiago Forte</a>.</p>
         </section>
 
-        <section id="solucao" aria-labelledby="solucao-titulo">
-          <h2 id="solucao-titulo">O que eu fiz</h2>
-          <p>Organizei minhas notas no Obsidian com o método PARA e separei dois espaços:</p>
-          <ul>
-            <li><strong>O meu:</strong> notas, reflexões e estudos que a IA pode ler e sugerir, mas não altera sem eu pedir.</li>
-            <li><strong>O da IA:</strong> uma pasta onde ela registra o que fez, guarda decisões, memória e documentos de projeto.</li>
-            <li><strong>Plugin próprio, em TypeScript:</strong> uma aba "Central" no Obsidian onde aparecem as sugestões da IA, com botões de aceitar e recusar.</li>
-            <li><strong>Assistente agendado:</strong> rotinas do Claude Code que rodam sozinhas todo dia e todo domingo, revisam o que mudou e deixam um relatório.</li>
-            <li><strong>Sincronizado pelo Git</strong> entre o notebook e o computador.</li>
-          </ul>
+        <section id="ia" aria-labelledby="ia-titulo">
+          <h2 id="ia-titulo">A vantagem da IA</h2>
+          <p>Markdown é texto puro, e qualquer IA consegue ler. Com isso, o segundo cérebro deixa de só guardar e passa a trabalhar junto: a IA encontra notas que falam do mesmo assunto, aponta projetos parados e lembra o que eu decidi semanas atrás. Mas, sem regras, ela enche o vault de texto que não é meu.</p>
+        </section>
+
+        <section id="erro" aria-labelledby="erro-titulo">
+          <h2 id="erro-titulo">O meu erro</h2>
+          <p>Meu primeiro segundo cérebro foi um template pronto da internet. Instalei os plugins, colei o prompt e deixei a IA montar tudo, com 100% de autoridade sobre o projeto. Depois do setup, ele entrou em desuso: eu não sabia o que existia ali dentro.</p>
+          <p><strong>Não adianta ter um segundo cérebro se você não sabe o que existe nele.</strong></p>
+        </section>
+
+        <section id="montagem" aria-labelledby="montagem-titulo">
+          <h2 id="montagem-titulo">Como montei o meu</h2>
+          <p>Recomecei do zero: apaguei as notas antigas e coloquei uma regra no centro de tudo: <strong>a IA pensa comigo, não por mim</strong>.</p>
+          <p>Comecei pela estrutura. Organizei as pastas no PARA e separei o que é meu do que é da IA: as pastas de notas são 100% minhas, e a IA tem uma pasta só dela no meu caso: Claude Obsidian, onde guarda o log de cada dia, a memória e os documentos de design. Toda nota ganhou as propriedades <code>tipo</code>, <code>status</code> e <code>criado</code>, e os painéis do Bases leem essas propriedades para mostrar o que está em andamento.</p>
+          <p>Depois vieram as regras. Escrevi num arquivo, o <code>CLAUDE.md</code>, o que a IA pode e não pode fazer: ela lê e sugere à vontade, mas só edita uma nota minha quando eu peço, registra tudo o que faz no log do dia e, num brainstorm, propõe ideias, mas quem escolhe sou tudo sou eu.</p>
+          <p>Por último, a automação. Programei um plugin em TypeScript com uma aba chamada Central e criei um assistente que roda sozinho na nuvem todo dia, às 06:07. Ele lê o vault e </p>
         </section>
 
         <section id="resultado" aria-labelledby="resultado-titulo">
           <h2 id="resultado-titulo">Resultado</h2>
-          <p>É o sistema que eu uso todo dia, inclusive para planejar e documentar este portfólio.</p>
-          <p class="case-note">Em breve: um print do grafo das notas e da Central funcionando.</p>
+          <ul class="case-gallery case-gallery-wide" aria-label="Telas do Obsidian">
+            <li>
+              <figure>
+                <img src="../assets/img/projects/second-brain/grafo.webp" width="1600" height="1000" loading="lazy" alt="Visão de grafo do Obsidian: pontos ligados por linhas, cada ponto uma nota e cada linha um link entre elas.">
+                <figcaption>Grafo de notas ligadas</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../assets/img/projects/second-brain/nota.webp" width="1600" height="1000" loading="lazy" alt="Uma nota aberta no Obsidian, com links para outras notas no texto e a lista de notas que apontam para ela.">
+                <figcaption>Uma ideia ligada a outras</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../assets/img/projects/second-brain/para.webp" width="1600" height="1000" loading="lazy" alt="Painel do Obsidian com as pastas do método PARA e os projetos em andamento, com status e data.">
+                <figcaption>Pastas no PARA</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../assets/img/projects/second-brain/central.webp" width="1600" height="1000" loading="lazy" alt="A Central, aba do plugin, com sugestões da IA e os botões Aceitar e Recusar.">
+                <figcaption>Central com sugestões da IA</figcaption>
+              </figure>
+            </li>
+          </ul>
+          <p class="case-note">As telas são de um vault de demonstração, com notas fictícias.</p>
+        </section>
+
+        <section id="portfolio" aria-labelledby="portfolio-titulo">
+          <h2 id="portfolio-titulo">O segundo cérebro e este portfólio</h2>
+          <p><strong>Eventos com um clique.</strong> Eu registro um evento numa nota, a IA monta o card como sugestão e, quando eu aceito, o plugin faz o commit e o Netlify publica.</p>
+          <p><strong>Um assistente que acompanha o projeto.</strong> Todo dia às 06:07, uma rotina do Claude Code lê o vault e deixa um relatório do portfólio com sugestões para eu decidir.</p>
+          <p><strong>Cada decisão registrada.</strong> O design, as decisões e o que mudou em cada dia ficam no vault.</p>
         </section>
 
         <section id="aprendizado" aria-labelledby="aprendizado-titulo">
           <h2 id="aprendizado-titulo">O que aprendi</h2>
-          <p>IA rende mais com regras claras: o que ela pode fazer, o que ela não pode e onde ela registra o que fez. Sem isso, ela vira uma caixa-preta.</p>
+          <p>Com o segundo cérebro, estou aprendendo a organizar melhor minhas ideias, rotinas e projetos. Com a integração da IA, estou descobrindo novos fluxos de trabalho que me poupam tempo e otimizam meu processo de criação.</p>
+          <p>Aprendi também o uso responsável da IA e ser crítico com as sugestões recebidas por ela, sempre verificando a precisão e relevância das informações antes de agir.</p>
         </section>
       </div>
     </div>
