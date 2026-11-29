@@ -503,12 +503,14 @@
 }
 
 .project-cover-larryking { background: #0d0d0d; }
+.project-cover-wakebar { background: #000; }
 .project-cover-streetlight { background: #24405a; }
 .project-cover-brain { background: #17171c; }
 .project-cover-portfolio { background: #00004d; }
 
 /* O mesmo nome no card (home) e no banner (case): é assim que o navegador sabe que um vira o outro. */
 .project-cover-larryking { view-transition-name: cover-larryking; }
+.project-cover-wakebar { view-transition-name: cover-wakebar; }
 .project-cover-streetlight { view-transition-name: cover-streetlight; }
 .project-cover-brain { view-transition-name: cover-brain; }
 .project-cover-portfolio { view-transition-name: cover-portfolio; }
@@ -1328,5 +1330,36 @@
 @keyframes intro-lift {
   to {
     transform: translateY(-100%);
+  }
+}
+
+/* ---------- Carregar mais projetos (projects.js) ---------- */
+
+.projects-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+/* Os cards novos sobem e aparecem, um depois do outro. */
+.is-revealed {
+  animation: project-reveal 0.5s ease-out var(--delay, 0ms) both;
+}
+
+@keyframes project-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-revealed {
+    animation: none;
   }
 }
