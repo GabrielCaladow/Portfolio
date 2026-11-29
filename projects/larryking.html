@@ -110,16 +110,16 @@
         <section id="linha-do-tempo" aria-labelledby="linha-do-tempo-titulo">
           <h2 id="linha-do-tempo-titulo">Linha do tempo</h2>
           <ol class="case-timeline">
-            <li><time datetime="2026-09-06">06/09</time>Primeiro dia de código.</li>
-            <li><time datetime="2026-09-13">13/09</time>Entrega: correções, app instalável no celular (PWA) e deploy.</li>
-            <li><time datetime="2026-09-20">20 e 21/09</time>Ajustes pedidos pela equipe: comprovante em imagem, venda com vários itens e dados do cliente.</li>
+            <li><time datetime="2026-09-06">06/09</time>Primeira reunião.</li>
+            <li><time datetime="2026-09-13">13/09</time>Fechamos e comecei a desenvolver.</li>
+            <li><time datetime="2026-09-20">20 e 21/09</time>Sistema finalizado 3 dias antes do evento.</li>
           </ol>
         </section>
 
         <section id="decisoes" aria-labelledby="decisoes-titulo">
           <h2 id="decisoes-titulo">Decisões técnicas</h2>
-          <p><strong>Catálogo grande sem travar.</strong> O catálogo de encomenda tinha cerca de 500 óculos. Ele carrega de 24 em 24 itens, e a busca acontece no banco, não no navegador.</p>
-          <p><strong>App instalável, sem dados velhos.</strong> O sistema é um PWA: o vendedor instala no celular e recebe um aviso quando sai uma versão nova. O cache guarda só a interface. Estoque e preço sempre vêm do banco, porque um preço desatualizado causaria uma venda errada.</p>
+          <p><strong>Catálogo grande sem travar.</strong> O catálogo de encomenda tinha cerca de 500 óculos. Ele carrega de 24 em 24 itens, e a busca acontece no supabase.</p>
+          <p><strong>App instalável, sem dados velhos.</strong> O sistema é um PWA: o vendedor instala no celular</p>
           <p><strong>Estoque ao vivo.</strong> Quando um vendedor vende, a quantidade muda na tela dos outros, pelo Supabase Realtime. Um debounce evita recarregar várias vezes quando duas vendas chegam juntas.</p>
         </section>
 
@@ -151,15 +151,12 @@
               </figure>
             </li>
           </ul>
-          <p class="case-note">As telas usam dados fictícios.</p>
-          <p class="case-note">Em breve: os números do evento.</p>
+          <p class="case-note">As telas usam dados fictícios: nomes, preços e vendas foram inventados para não expor os dados da LarryKing.</p>
         </section>
 
         <section id="aprendizado" aria-labelledby="aprendizado-titulo">
           <h2 id="aprendizado-titulo">O que aprendi</h2>
-          <p><strong>Quem usa muda o produto:</strong> o comprovante em imagem e a venda com vários itens vieram da equipe, no meio da feira.</p>
-          <p>Construir rápido com IA resolve o problema na hora, mas o código precisa de organização para durar e para outras pessoas entenderem.</p>
-          <p>Por isso este portfólio foi feito com calma, parte por parte, e com o código aberto.</p>
+          <p><strong>Quem usa define um produto:</strong> um sistema feito sob medida supre necessidades que nem a cliente imaginava.</p>
         </section>
       </div>
     </div>
