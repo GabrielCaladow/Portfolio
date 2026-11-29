@@ -469,6 +469,15 @@
   height: 72px;
 }
 
+/* Imagem que ocupa a capa inteira, recortada no centro (ex.: o grafo do segundo cérebro). */
+.project-cover-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 /* Logo do cliente no lugar do ícone; o fundo é o preto do próprio app da LarryKing. */
 /* Absoluta para a altura em % valer sobre a capa, sem a imagem esticar o card. */
 .project-cover-logo {
@@ -481,7 +490,7 @@
 
 .project-cover-larryking { background: #0d0d0d; }
 .project-cover-streetlight { background: #24405a; }
-.project-cover-brain { background: #3a2463; }
+.project-cover-brain { background: #262626; }
 .project-cover-portfolio { background: #00004d; }
 
 /* O mesmo nome no card (home) e no banner (case): é assim que o navegador sabe que um vira o outro. */
