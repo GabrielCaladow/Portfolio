@@ -77,7 +77,7 @@
 
     <div class="case-banner">
       <div class="project-cover project-cover-portfolio">
-        <svg class="project-cover-icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#github"></use></svg>
+        <span class="project-cover-wordmark" aria-hidden="true">Gabriel Calado<span class="logo-dot">.</span></span>
       </div>
     </div>
 
@@ -85,6 +85,7 @@
       <nav class="case-toc" aria-label="Partes do case">
         <a href="#problema">O problema</a>
         <a href="#solucao">O que eu fiz</a>
+        <a href="#decisoes">Decisões técnicas</a>
         <a href="#resultado">Resultado</a>
         <a href="#aprendizado">O que aprendi</a>
       </nav>
@@ -92,7 +93,7 @@
       <div class="case-content">
         <section id="problema" aria-labelledby="problema-titulo">
           <h2 id="problema-titulo">O problema</h2>
-          <p>Eu precisava de um portfólio para a faculdade e para recrutadores. Mas não queria só uma página bonita: queria um site que eu entendesse linha por linha, com código aberto e seguro.</p>
+          <p>Estava precisando construir um perfil profissional </p>
         </section>
 
         <section id="solucao" aria-labelledby="solucao-titulo">
@@ -107,6 +108,14 @@
             <li><strong>Segurança por padrão:</strong> política de segurança de conteúdo (CSP) sem scripts nem estilos escritos dentro do HTML, nenhuma dependência de terceiros e foto sem metadados.</li>
             <li><strong>Planejado com IA:</strong> o design, as decisões e o registro de cada dia ficaram no meu segundo cérebro, com a IA como parceira de projeto.</li>
           </ul>
+        </section>
+
+        <section id="decisoes" aria-labelledby="decisoes-titulo">
+          <h2 id="decisoes-titulo">Decisões técnicas</h2>
+          <p><strong>Sem framework e sem dependências.</strong> Só HTML, CSS e JavaScript, sem etapa de build: o navegador lê os arquivos como eles estão. Cada comportamento tem o seu módulo de JavaScript, e as cores e medidas ficam num arquivo de tokens.</p>
+          <p><strong>Segurança por padrão.</strong> Uma política de segurança de conteúdo (CSP) que só aceita scripts e estilos do próprio site, sem nada escrito dentro do HTML, e cabeçalhos de segurança configurados no Netlify.</p>
+          <p><strong>Conteúdo que se atualiza sozinho.</strong> Posts, eventos e vídeos vêm de arquivos JSON. Uma GitHub Action roda todo dia, lê o feed do meu canal no YouTube e publica os vídeos novos; os eventos chegam do meu segundo cérebro.</p>
+          <p><strong>Visitas sem cookies.</strong> O GoatCounter conta as visitas e os cliques de contato sem cookies e sem banner, e o script fica no próprio repositório para a CSP continuar fechada.</p>
         </section>
 
         <section id="resultado" aria-labelledby="resultado-titulo">

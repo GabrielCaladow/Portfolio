@@ -469,6 +469,20 @@
   height: 72px;
 }
 
+/* Capa em texto: o nome por extenso, no estilo da logo do header (ponto coral).
+   O tamanho acompanha a largura da capa (cqi), então serve no card e no banner. */
+.project-cover {
+  container-type: inline-size;
+}
+
+.project-cover-wordmark {
+  color: var(--cream);
+  font-size: 11cqi;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+
 /* Imagem que ocupa a capa inteira, recortada no centro (ex.: o grafo do segundo cérebro). */
 .project-cover-photo {
   position: absolute;
