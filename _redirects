@@ -7,3 +7,6 @@
 # Endereço que não existe dentro de /en/ mostra o 404 em inglês. Os outros caem no /404.html.
 # Sem "!", a regra só vale quando não há arquivo no caminho: as páginas que existem continuam normais.
 /en/*  /en/404.html  404
+
+# O endereço antigo do Netlify vira o domínio próprio, para o Google não ver o site duplicado.
+https://gabrielcalado.netlify.app/*  https://gabrielcalado.com/:splat  301!
