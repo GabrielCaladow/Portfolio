@@ -87,6 +87,19 @@
   }
 }
 
+/* Celular estreito: mais espaço para a pílula de idioma (ver components.css). */
+@media (max-width: 480px) {
+  .header-bar {
+    gap: 4px;
+  }
+
+  .logo-mark {
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+  }
+}
+
 /* ---------- Seções ---------- */
 
 .section {

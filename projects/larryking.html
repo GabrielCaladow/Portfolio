@@ -7,14 +7,19 @@
   <title>Sistema de vendas da LarryKing · Gabriel Calado</title>
   <meta name="description" content="Case: sistema de vendas e estoque que Gabriel Calado construiu com IA para a LarryKing usar numa feira.">
   <meta name="author" content="Gabriel Calado">
+  <!-- Versões do site em cada idioma, para o Google mostrar a certa. -->
+  <link rel="alternate" hreflang="pt-BR" href="https://gabrielcalado.com/projects/larryking.html">
+  <link rel="alternate" hreflang="en" href="https://gabrielcalado.com/en/projects/larryking.html">
+  <link rel="alternate" hreflang="x-default" href="https://gabrielcalado.com/projects/larryking.html">
   <!-- Prévia do link no LinkedIn e em outras redes (Open Graph). A imagem precisa de endereço completo. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gabriel Calado">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:url" content="https://gabrielcalado.netlify.app/projects/larryking.html">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://gabrielcalado.com/projects/larryking.html">
   <meta property="og:title" content="Sistema de vendas da LarryKing · Gabriel Calado">
   <meta property="og:description" content="Case: sistema de vendas e estoque que Gabriel Calado construiu com IA para a LarryKing usar numa feira.">
-  <meta property="og:image" content="https://gabrielcalado.netlify.app/assets/img/og.jpg">
+  <meta property="og:image" content="https://gabrielcalado.com/assets/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Gabriel Calado, estudante de Ciência da Computação na CESAR School">
@@ -49,6 +54,10 @@
         </ul>
       </nav>
       <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <span class="lang-option" aria-current="true" lang="pt-BR">PT</span>
+          <a class="lang-option" href="../en/projects/larryking.html" hreflang="en" lang="en" aria-label="EN, read in English">EN</a>
+        </div>
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Tema escuro" aria-pressed="false">
           <svg class="icon icon-moon" aria-hidden="true"><use href="../assets/icons/sprite.svg#moon"></use></svg>
           <svg class="icon icon-sun" aria-hidden="true"><use href="../assets/icons/sprite.svg#sun"></use></svg>
@@ -89,7 +98,6 @@
       <nav class="case-toc" aria-label="Partes do case">
         <a href="#problema">O problema</a>
         <a href="#solucao">O que eu fiz</a>
-        <a href="#linha-do-tempo">Linha do tempo</a>
         <a href="#decisoes">Decisões técnicas</a>
         <a href="#resultado">Resultado</a>
         <a href="#aprendizado">O que aprendi</a>
@@ -106,14 +114,6 @@
           <p>Fiz reuniões com a equipe e acompanhei pelo WhatsApp para entender o que eles precisavam. Com isso, desenvolvi um app de vendas para celular com a cara da marca: catálogo com estoque, registro de venda, histórico com estorno e um painel para o administrador acompanhar o faturamento. As funcionalidades foram ajustadas de acordo com as demandas e com a participação da equipe.</p>
         </section>
 
-        <section id="linha-do-tempo" aria-labelledby="linha-do-tempo-titulo">
-          <h2 id="linha-do-tempo-titulo">Linha do tempo</h2>
-          <ol class="case-timeline">
-            <li><time datetime="2026-09-06">06/09</time>Primeira reunião.</li>
-            <li><time datetime="2026-09-13">13/09</time>Fechamos e comecei a desenvolver.</li>
-            <li><time datetime="2026-09-20">20 e 21/09</time>Sistema finalizado 3 dias antes do evento.</li>
-          </ol>
-        </section>
 
         <section id="decisoes" aria-labelledby="decisoes-titulo">
           <h2 id="decisoes-titulo">Decisões técnicas</h2>
@@ -155,7 +155,8 @@
 
         <section id="aprendizado" aria-labelledby="aprendizado-titulo">
           <h2 id="aprendizado-titulo">O que aprendi</h2>
-          <p><strong>Quem usa define um produto:</strong> um sistema feito sob medida supre necessidades que nem o cliente imaginava.</p>
+          <p><strong>Quem usa define um produto.</strong> Um sistema feito sob medida supre necessidades que nem o cliente imaginava.</p>
+          <p><strong>Comunicação é peça-chave.</strong> Sem o contato constante com o cliente, o software não sairia completo e resolvendo 100% das dores do cliente.</p>
         </section>
       </div>
     </div>

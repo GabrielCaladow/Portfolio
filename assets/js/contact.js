@@ -1,4 +1,7 @@
 const FEEDBACK_MS = 3000;
+const EN = document.documentElement.lang.startsWith("en");
+const COPIED = EN ? "Email copied! Just paste it." : "E-mail copiado! É só colar.";
+const COPY_BELOW = EN ? "Copy the address below" : "Copie o endereço abaixo";
 
 // Jeito antigo de copiar, para navegadores que bloqueiam a API da área de transferência:
 // seleciona o texto na tela e pede a cópia da seleção.
@@ -33,7 +36,7 @@ export function initContact() {
 
     link.addEventListener("click", async () => {
       const copied = await copy(link.dataset.copyEmail, address);
-      label.textContent = copied ? "E-mail copiado! É só colar." : "Copie o endereço abaixo";
+      label.textContent = copied ? COPIED : COPY_BELOW;
 
       clearTimeout(timer);
       timer = setTimeout(() => {

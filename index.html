@@ -7,14 +7,19 @@
   <title>Gabriel Calado · Portfólio</title>
   <meta name="description" content="Portfólio de Gabriel Calado, estudante de Ciência da Computação na CESAR School construindo produtos com IA.">
   <meta name="author" content="Gabriel Calado">
+  <!-- Versões do site em cada idioma, para o Google mostrar a certa. -->
+  <link rel="alternate" hreflang="pt-BR" href="https://gabrielcalado.com/">
+  <link rel="alternate" hreflang="en" href="https://gabrielcalado.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://gabrielcalado.com/">
   <!-- Prévia do link no LinkedIn e em outras redes (Open Graph). A imagem precisa de endereço completo. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gabriel Calado">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:url" content="https://gabrielcalado.netlify.app/">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://gabrielcalado.com/">
   <meta property="og:title" content="Gabriel Calado · Portfólio">
   <meta property="og:description" content="Portfólio de Gabriel Calado, estudante de Ciência da Computação na CESAR School construindo produtos com IA.">
-  <meta property="og:image" content="https://gabrielcalado.netlify.app/assets/img/og.jpg">
+  <meta property="og:image" content="https://gabrielcalado.com/assets/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Gabriel Calado, estudante de Ciência da Computação na CESAR School">
@@ -79,6 +84,10 @@
         </ul>
       </nav>
       <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <span class="lang-option" aria-current="true" lang="pt-BR">PT</span>
+          <a class="lang-option" href="en/index.html" hreflang="en" lang="en" aria-label="EN, read in English">EN</a>
+        </div>
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Tema escuro" aria-pressed="false">
           <svg class="icon icon-moon" aria-hidden="true"><use href="assets/icons/sprite.svg#moon"></use></svg>
           <svg class="icon icon-sun" aria-hidden="true"><use href="assets/icons/sprite.svg#sun"></use></svg>
@@ -333,7 +342,7 @@
 
     <section id="novidades" class="section section-compact" aria-labelledby="novidades-titulo">
       <h2 id="novidades-titulo" class="section-title">O que eu ando <span class="highlight">produzindo</span></h2>
-      <p class="section-lead">Vem acompanhar meu linkedin.</p>
+      <p class="section-lead">Vem acompanhar meu LinkedIn.</p>
 
       <ul class="feed" data-feed="posts"></ul>
       <p class="feed-empty" data-feed-empty="posts" hidden>Os primeiros posts aparecerão aqui em breve...</p>

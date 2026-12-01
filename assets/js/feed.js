@@ -1,14 +1,38 @@
-const MONTHS = ["JAN", "FEV", "MAR", "ABR", "MAI", "JUN", "JUL", "AGO", "SET", "OUT", "NOV", "DEZ"];
+// O idioma vem do <html lang> da página: a versão em inglês fica em /en/ e usa este mesmo arquivo.
+const EN = document.documentElement.lang.startsWith("en");
+const TEXT = EN
+  ? {
+      locale: "en",
+      months: ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"],
+      headline: "Computer Science student · CESAR School",
+      fullPost: "See the full post on LinkedIn",
+      pastEvent: "Past event:",
+      nextEvent: "Upcoming event:",
+    }
+  : {
+      locale: "pt-BR",
+      months: ["JAN", "FEV", "MAR", "ABR", "MAI", "JUN", "JUL", "AGO", "SET", "OUT", "NOV", "DEZ"],
+      headline: "Estudante de Ciência da Computação · CESAR School",
+      fullPost: "Ver post completo no LinkedIn",
+      pastEvent: "Evento que já aconteceu:",
+      nextEvent: "Próximo evento:",
+    };
+
+// Os caminhos partem da raiz do site, calculada a partir deste arquivo (assets/js/feed.js).
+// Assim funcionam tanto em / quanto em /en/.
+const ROOT = new URL("../../", import.meta.url);
+const asset = (path) => new URL(path, ROOT).href;
+
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 const LINKEDIN = "https://www.linkedin.com/";
 const MAX_POSTS = 3;
 const POST_IMAGE = /^assets\/img\/posts\/[\w-]+\.(webp|jpe?g|png)$/;
 const AUTHOR = {
   name: "Gabriel Calado",
-  headline: "Estudante de Ciência da Computação · CESAR School",
-  avatar: "assets/img/avatar.webp",
+  headline: TEXT.headline,
+  avatar: asset("assets/img/avatar.webp"),
 };
-const relativeTime = new Intl.RelativeTimeFormat("pt-BR", { numeric: "auto" });
+const relativeTime = new Intl.RelativeTimeFormat(TEXT.locale, { numeric: "auto" });
 
 // Os JSON são escritos pelas automações do segundo cérebro, então tudo é conferido
 // antes de aparecer, e o texto entra sempre com textContent, nunca como HTML.
@@ -34,6 +58,7 @@ const isValidEvent = (event) =>
   isText(event.city) &&
   optionalText(event.place) &&
   optionalText(event.tagline) &&
+  optionalText(event.tagline_en) &&
   (event.url === undefined || (isText(event.url) && event.url.startsWith("https://"))) &&
   (event.colors === undefined || (HEX_COLOR.test(event.colors.from) && HEX_COLOR.test(event.colors.to)));
 
@@ -61,7 +86,7 @@ function icon(name, className) {
   svg.setAttribute("class", className);
   svg.setAttribute("aria-hidden", "true");
   const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
-  use.setAttribute("href", `assets/icons/sprite.svg#${name}`);
+  use.setAttribute("href", `${asset("assets/icons/sprite.svg")}#${name}`);
   svg.append(use);
   return svg;
 }
@@ -92,13 +117,13 @@ function renderPost(post) {
 
   if (post.image) {
     const image = element("img", "post-image");
-    image.src = post.image;
+    image.src = asset(post.image);
     image.alt = "";
     image.loading = "lazy";
     card.append(image);
   }
 
-  card.append(element("span", "post-more", "Ver post completo no LinkedIn"));
+  card.append(element("span", "post-more", TEXT.fullPost));
   item.append(card);
   return item;
 }
@@ -113,7 +138,7 @@ function renderVideo(video) {
 
   const cover = element("div", "video-cover");
   const thumbnail = element("img", "video-thumbnail");
-  thumbnail.src = `assets/img/videos/${video.id}.jpg`;
+  thumbnail.src = asset(`assets/img/videos/${video.id}.jpg`);
   thumbnail.alt = "";
   thumbnail.loading = "lazy";
   cover.append(thumbnail, icon("youtube", "video-play"));
@@ -129,8 +154,8 @@ function renderVideo(video) {
 // "12" ou "11–14" e o mês. Se o evento atravessar o mês, o mês vira "NOV–DEZ".
 function eventDays(event) {
   const end = event.endDate ?? event.date;
-  const startMonth = MONTHS[Number(event.date.slice(5, 7)) - 1];
-  const endMonth = MONTHS[Number(end.slice(5, 7)) - 1];
+  const startMonth = TEXT.months[Number(event.date.slice(5, 7)) - 1];
+  const endMonth = TEXT.months[Number(end.slice(5, 7)) - 1];
   const days = end === event.date ? event.date.slice(8, 10) : `${event.date.slice(8, 10)}–${end.slice(8, 10)}`;
   return { days, month: startMonth === endMonth ? startMonth : `${startMonth}–${endMonth}` };
 }
@@ -157,10 +182,12 @@ function renderEvent(event) {
 
   const info = element("div", "ticket-info");
   info.append(
-    element("span", "visually-hidden", past ? "Evento que já aconteceu:" : "Próximo evento:"),
+    element("span", "visually-hidden", past ? TEXT.pastEvent : TEXT.nextEvent),
     element("h3", "ticket-name", event.name),
   );
-  if (event.tagline) info.append(element("p", "ticket-tagline", event.tagline));
+  // Sem tagline_en, a versão em inglês mostra a original (muitas são o slogan oficial do evento).
+  const tagline = EN ? (event.tagline_en ?? event.tagline) : event.tagline;
+  if (tagline) info.append(element("p", "ticket-tagline", tagline));
   info.append(element("p", "ticket-where", event.place ? `${event.city} · ${event.place}` : event.city));
 
   if (event.url) {
@@ -199,7 +226,7 @@ async function fillFeed({ name, url, isValid, render, order }) {
 export function initFeeds() {
   fillFeed({
     name: "posts",
-    url: "assets/data/posts.json",
+    url: asset("assets/data/posts.json"),
     isValid: isValidPost,
     render: renderPost,
     order: (posts) => posts.sort((a, b) => b.date.localeCompare(a.date)).slice(0, MAX_POSTS),
@@ -207,7 +234,7 @@ export function initFeeds() {
 
   fillFeed({
     name: "videos",
-    url: "assets/data/videos.json",
+    url: asset("assets/data/videos.json"),
     isValid: isValidVideo,
     render: renderVideo,
     order: (videos) => videos.sort((a, b) => b.date.localeCompare(a.date)),
@@ -215,7 +242,7 @@ export function initFeeds() {
 
   fillFeed({
     name: "events",
-    url: "assets/data/events.json",
+    url: asset("assets/data/events.json"),
     isValid: isValidEvent,
     render: renderEvent,
     // Os próximos primeiro (do mais perto ao mais longe), depois os que já passaram (do mais recente).

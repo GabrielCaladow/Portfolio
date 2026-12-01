@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <title>My second brain · Gabriel Calado</title>
+  <meta name="description" content="Case study: how Gabriel Calado uses AI every day in an Obsidian second brain, with a custom plugin and a scheduled assistant.">
+  <meta name="author" content="Gabriel Calado">
+  <link rel="alternate" hreflang="pt-BR" href="https://gabrielcalado.com/projects/second-brain.html">
+  <link rel="alternate" hreflang="en" href="https://gabrielcalado.com/en/projects/second-brain.html">
+  <link rel="alternate" hreflang="x-default" href="https://gabrielcalado.com/projects/second-brain.html">
+  <!-- Prévia do link no LinkedIn e em outras redes (Open Graph). A imagem precisa de endereço completo. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gabriel Calado">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:url" content="https://gabrielcalado.com/en/projects/second-brain.html">
+  <meta property="og:title" content="My second brain · Gabriel Calado">
+  <meta property="og:description" content="Case study: how Gabriel Calado uses AI every day in an Obsidian second brain, with a custom plugin and a scheduled assistant.">
+  <meta property="og:image" content="https://gabrielcalado.com/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Gabriel Calado, Computer Science student at CESAR School">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="../../assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/project.css">
+  <script src="../../assets/js/theme.js"></script>
+  <script src="../../assets/js/count.js" data-goatcounter="https://gabrielcalado.goatcounter.com/count" async></script>
+  <script type="module" src="../../assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Skip to content</a>
+  <div class="header-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <a class="logo" href="../index.html" aria-label="Gabriel Calado, back to home">
+        <span class="logo-mark" aria-hidden="true">G<span class="logo-dot">.</span></span>
+      </a>
+      <nav aria-label="Portfolio sections">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html#inicio"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#home"></use></svg><span class="nav-label">Home</span></a></li>
+          <li><a class="nav-link" href="../index.html#projetos"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#grid"></use></svg><span class="nav-label">Projects</span></a></li>
+          <li><a class="nav-link" href="../index.html#sobre"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#user"></use></svg><span class="nav-label">About</span></a></li>
+          <li><a class="nav-link" href="../index.html#novidades"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#activity"></use></svg><span class="nav-label">Updates</span></a></li>
+          <li><a class="nav-link" href="../index.html#eventos"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#calendar"></use></svg><span class="nav-label">Events</span></a></li>
+          <li><a class="nav-link" href="../index.html#contato"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#mail"></use></svg><span class="nav-label">Contact</span></a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a class="lang-option" href="../../projects/second-brain.html" hreflang="pt-BR" lang="pt-BR" aria-label="PT, ler em português">PT</a>
+          <span class="lang-option" aria-current="true" lang="en">EN</span>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Dark theme" aria-pressed="false">
+          <svg class="icon icon-moon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#moon"></use></svg>
+          <svg class="icon icon-sun" aria-hidden="true"><use href="../../assets/icons/sprite.svg#sun"></use></svg>
+        </button>
+        <a class="header-cta" href="../index.html#contato">
+          <svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#mail"></use></svg>
+          <span class="header-cta-label">Let's talk</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="case">
+    <a class="case-back" href="../index.html#projetos">← Back to projects</a>
+
+    <p class="pill">AI-powered productivity</p>
+    <h1 class="case-title">My <span class="highlight">second brain</span></h1>
+
+    <div class="case-meta">
+      <ul class="case-tools" aria-label="Tools used">
+        <li><svg class="icon" role="img" aria-label="Obsidian"><use href="../../assets/icons/sprite.svg#obsidian"></use></svg></li>
+        <li><svg class="icon" role="img" aria-label="TypeScript"><use href="../../assets/icons/sprite.svg#typescript"></use></svg></li>
+        <li><svg class="icon" role="img" aria-label="Git"><use href="../../assets/icons/sprite.svg#git"></use></svg></li>
+      </ul>
+    </div>
+
+    <div class="case-banner">
+      <div class="project-cover project-cover-brain">
+        <img class="project-cover-photo" src="../../assets/img/projects/second-brain/capa.webp" width="1440" height="900" alt="Second brain cover">
+      </div>
+    </div>
+
+    <div class="case-body">
+      <nav class="case-toc" aria-label="Case study sections">
+        <a href="#o-que-e">What it is</a>
+        <a href="#ia">Where AI comes in</a>
+        <a href="#erro">My mistake</a>
+        <a href="#montagem">How I built mine</a>
+        <a href="#resultado">Results</a>
+        <a href="#portfolio">This portfolio</a>
+        <a href="#aprendizado">What I learned</a>
+      </nav>
+
+      <div class="case-content">
+        <section id="o-que-e" aria-labelledby="o-que-e-titulo">
+          <h2 id="o-que-e-titulo">What a second brain is</h2>
+          <p>It's a place outside your head where you keep ideas, studies, and projects in a way that makes them easy to come back to. It's based on the <strong>Zettelkasten</strong>, the "slip box" of sociologist Niklas Luhmann: each card holds a single idea and links to other cards. The value lies in the connections, which over time produce ideas that no single card held on its own.</p>
+          <p>In Obsidian, each note is a Markdown file, and links written <code>[[like this]]</code> play the role of the cards. To organize my projects, I use the PARA method (Projects, Areas, Resources, and Archives) created by <a href="https://www.buildingasecondbrain.com/" target="_blank" rel="noopener noreferrer">Tiago Forte</a>.</p>
+        </section>
+
+        <section id="ia" aria-labelledby="ia-titulo">
+          <h2 id="ia-titulo">Where AI comes in</h2>
+          <p>Markdown is plain text, and any AI can read it. That means the second brain stops being just storage and starts working alongside you: the AI finds notes on the same topic, points out stalled projects, and reminds me of what I decided weeks ago. But without rules, it fills the vault with text that isn't mine.</p>
+        </section>
+
+        <section id="erro" aria-labelledby="erro-titulo">
+          <h2 id="erro-titulo">My mistake</h2>
+          <p>My first second brain was a ready-made template I found online. I installed the plugins, pasted in the prompt, and let the AI set everything up, with full authority over the project. Once the setup was done, I stopped using it: I didn't know what was in there.</p>
+          <p><strong>A second brain is useless if you don't know what's in it.</strong></p>
+        </section>
+
+        <section id="montagem" aria-labelledby="montagem-titulo">
+          <h2 id="montagem-titulo">How I built mine</h2>
+          <p>I started over from scratch: I deleted my old notes and put one rule at the center of everything: <strong>AI thinks with me, not for me</strong>.</p>
+          <p>I began with the structure. I organized my folders using PARA and separated what's mine from what belongs to the AI: the note folders are 100% mine, and the AI has a folder of its own (in my case, Claude Obsidian), where it keeps a daily log, its memory, and design documents. Every note got the properties <code>tipo</code> (type), <code>status</code>, and <code>criado</code> (created), and Bases dashboards read those properties to show what's in progress.</p>
+          <p>Then came the rules. In a file called <code>CLAUDE.md</code>, I wrote down what the AI can and can't do: it can read and make suggestions freely, but it only edits one of my notes when I ask it to, it logs everything it does in the daily log, and in a brainstorm it proposes ideas, but I'm the one who makes the call.</p>
+          <p>Last came automation. I wrote a TypeScript plugin with a tab called Central and set up an assistant that runs on its own in the cloud every day at 6:07 a.m. It reads the vault and runs the routine automations I've configured.</p>
+        </section>
+
+        <section id="resultado" aria-labelledby="resultado-titulo">
+          <h2 id="resultado-titulo">Results</h2>
+          <ul class="case-gallery case-gallery-wide" aria-label="Obsidian screens">
+            <li>
+              <figure>
+                <img src="../../assets/img/projects/second-brain/grafo.webp" width="1600" height="1000" loading="lazy" alt="Obsidian graph view">
+                <figcaption>Graph of linked notes</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../../assets/img/projects/second-brain/nota.webp" width="1600" height="1000" loading="lazy" alt="Note in Obsidian">
+                <figcaption>An idea linked to others</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../../assets/img/projects/second-brain/para.webp" width="1600" height="1000" loading="lazy" alt="PARA dashboard">
+                <figcaption>Folders organized with PARA</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../../assets/img/projects/second-brain/central.webp" width="1600" height="1000" loading="lazy" alt="Central">
+                <figcaption>Central with AI suggestions</figcaption>
+              </figure>
+            </li>
+          </ul>
+          <p class="case-note">These screens come from a demo vault with fictional notes.</p>
+        </section>
+
+        <section id="portfolio" aria-labelledby="portfolio-titulo">
+          <h2 id="portfolio-titulo">The second brain and this portfolio</h2>
+          <p><strong>LinkedIn and YouTube:</strong> Every day, the assistant checks whether there's a new post to publish here on the portfolio.</p>
+          <p><strong>An assistant that keeps an eye on the portfolio:</strong> Every day at 6:07 a.m., a Claude Code routine reads the vault and leaves a portfolio report with suggestions, and I decide what goes live, such as adding a new project or updating existing content.</p>
+        </section>
+
+        <section id="aprendizado" aria-labelledby="aprendizado-titulo">
+          <h2 id="aprendizado-titulo">What I learned</h2>
+          <p>My second brain is teaching me to better organize my ideas, routines, and projects. By bringing AI into it, I'm discovering new workflows that save me time and streamline my creative process.</p>
+          <p>I've also learned to use AI responsibly and to think critically about its suggestions, always checking that the information is accurate and relevant before acting on it.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

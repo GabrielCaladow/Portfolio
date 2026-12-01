@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <title>This portfolio · Gabriel Calado</title>
+  <meta name="description" content="Case study: how Gabriel Calado built this portfolio with plain HTML, CSS, and JavaScript, secure by default and automated with GitHub Actions.">
+  <meta name="author" content="Gabriel Calado">
+  <link rel="alternate" hreflang="pt-BR" href="https://gabrielcalado.com/projects/portfolio.html">
+  <link rel="alternate" hreflang="en" href="https://gabrielcalado.com/en/projects/portfolio.html">
+  <link rel="alternate" hreflang="x-default" href="https://gabrielcalado.com/projects/portfolio.html">
+  <!-- Prévia do link no LinkedIn e em outras redes (Open Graph). A imagem precisa de endereço completo. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gabriel Calado">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:url" content="https://gabrielcalado.com/en/projects/portfolio.html">
+  <meta property="og:title" content="This portfolio · Gabriel Calado">
+  <meta property="og:description" content="Case study: how Gabriel Calado built this portfolio with plain HTML, CSS, and JavaScript, secure by default and automated with GitHub Actions.">
+  <meta property="og:image" content="https://gabrielcalado.com/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Gabriel Calado, Computer Science student at CESAR School">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="../../assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/project.css">
+  <script src="../../assets/js/theme.js"></script>
+  <script src="../../assets/js/count.js" data-goatcounter="https://gabrielcalado.goatcounter.com/count" async></script>
+  <script type="module" src="../../assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Skip to content</a>
+  <div class="header-sentinel" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <a class="logo" href="../index.html" aria-label="Gabriel Calado, back to home">
+        <span class="logo-mark" aria-hidden="true">G<span class="logo-dot">.</span></span>
+      </a>
+      <nav aria-label="Portfolio sections">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html#inicio"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#home"></use></svg><span class="nav-label">Home</span></a></li>
+          <li><a class="nav-link" href="../index.html#projetos"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#grid"></use></svg><span class="nav-label">Projects</span></a></li>
+          <li><a class="nav-link" href="../index.html#sobre"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#user"></use></svg><span class="nav-label">About</span></a></li>
+          <li><a class="nav-link" href="../index.html#novidades"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#activity"></use></svg><span class="nav-label">Updates</span></a></li>
+          <li><a class="nav-link" href="../index.html#eventos"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#calendar"></use></svg><span class="nav-label">Events</span></a></li>
+          <li><a class="nav-link" href="../index.html#contato"><svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#mail"></use></svg><span class="nav-label">Contact</span></a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a class="lang-option" href="../../projects/portfolio.html" hreflang="pt-BR" lang="pt-BR" aria-label="PT, ler em português">PT</a>
+          <span class="lang-option" aria-current="true" lang="en">EN</span>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Dark theme" aria-pressed="false">
+          <svg class="icon icon-moon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#moon"></use></svg>
+          <svg class="icon icon-sun" aria-hidden="true"><use href="../../assets/icons/sprite.svg#sun"></use></svg>
+        </button>
+        <a class="header-cta" href="../index.html#contato">
+          <svg class="icon" aria-hidden="true"><use href="../../assets/icons/sprite.svg#mail"></use></svg>
+          <span class="header-cta-label">Let's talk</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="case">
+    <a class="case-back" href="../index.html#projetos">← Back to projects</a>
+
+    <p class="pill">Open source</p>
+    <h1 class="case-title">This <span class="highlight">portfolio</span></h1>
+
+    <ul class="case-tools" aria-label="Tools used">
+      <li><svg class="icon" role="img" aria-label="HTML"><use href="../../assets/icons/sprite.svg#html5"></use></svg></li>
+      <li><svg class="icon" role="img" aria-label="CSS"><use href="../../assets/icons/sprite.svg#css3"></use></svg></li>
+      <li><svg class="icon" role="img" aria-label="JavaScript"><use href="../../assets/icons/sprite.svg#javascript"></use></svg></li>
+      <li><svg class="icon" role="img" aria-label="GitHub"><use href="../../assets/icons/sprite.svg#github"></use></svg></li>
+    </ul>
+
+    <div class="case-banner">
+      <div class="project-cover project-cover-portfolio">
+        <span class="project-cover-wordmark" aria-hidden="true">Gabriel Calado<span class="logo-dot">.</span></span>
+      </div>
+    </div>
+
+    <div class="case-body">
+      <nav class="case-toc" aria-label="Case study sections">
+        <a href="#problema">Why I built it</a>
+        <a href="#solucao">Planning</a>
+        <a href="#decisoes">Technical decisions</a>
+        <a href="#resultado">Results</a>
+        <a href="#aprendizado">What I learned</a>
+      </nav>
+
+      <div class="case-content">
+        <section id="problema" aria-labelledby="problema-titulo">
+          <h2 id="problema-titulo">Why I built it</h2>
+          <p>A strong professional presence is essential for anyone working in tech, so I decided to use this site to show my work and skills in a clear, professional way. But a professional profile isn't built on a single website. It comes from bringing several tools together, which is why I connected my LinkedIn, my YouTube channel, and my GitHub to this portfolio, all in one place.</p>
+        </section>
+
+        <section id="solucao" aria-labelledby="solucao-titulo">
+          <h2 id="solucao-titulo">Planning</h2>
+          <ul>
+            <li><strong>Research:</strong> I did UX research to better understand what users need and create a more intuitive experience. I also studied what companies and recruiters want to see in a professional profile.</li>
+            <li><strong>Color palette:</strong> I've always loved blue and white, but I adapted them to include shades that are hard to forget. That's how I landed on navy, cream, and coral.</li>
+            <li><strong>Design:</strong> I designed this site to be responsive and accessible, with a clear content structure and simple navigation. I took inspiration from professionals I admire and adapted it to my own style.</li>
+          </ul>
+        </section>
+
+        <section id="decisoes" aria-labelledby="decisoes-titulo">
+          <h2 id="decisoes-titulo">Technical decisions</h2>
+          <p><strong>No frameworks, no dependencies.</strong> Just HTML, CSS, and JavaScript, with no build step: the browser reads the files exactly as they are. Each behavior lives in its own JavaScript module.</p>
+          <p><strong>Security:</strong> A Content Security Policy (CSP) that only accepts scripts and styles from the site itself, with nothing inline in the HTML, plus security headers configured on Netlify. I also stripped the metadata from my photo before publishing it.</p>
+          <p><strong>Content that updates itself.</strong> Posts, events, and videos come from JSON files. A GitHub Action runs every day, reads my YouTube channel's feed, and publishes any new videos. Events come from my second brain, which manages all of it.</p>
+        </section>
+
+        <section id="resultado" aria-labelledby="resultado-titulo">
+          <h2 id="resultado-titulo">Results</h2>
+          <p></p>
+
+          <h3>Architecture</h3>
+          <pre class="case-tree"><code>portfolio/
+├── index.html              home page
+├── projects/               one page per case study
+├── en/                     English version
+├── obrigado.html · 404.html
+├── assets/
+│   ├── css/                tokens, base, layout, components, and case studies
+│   ├── js/                 one module per behavior
+│   ├── data/               posts, events, and videos as JSON
+│   ├── icons/sprite.svg    every icon in a single file
+│   ├── fonts/              Geist font, served by the site itself
+│   └── img/
+├── scripts/update-videos.mjs
+├── .github/workflows/      the daily video routine
+└── _headers                Netlify CSP and security headers</code></pre>
+
+          <h3>Proof it works</h3>
+          <ul class="case-gallery case-gallery-wide" aria-label="Proof it works">
+            <li>
+              <figure>
+                <img src="../../assets/img/projects/portfolio/observatory.webp" width="1440" height="900" loading="lazy" alt="Mozilla Observatory">
+                <figcaption>Mozilla Observatory: A+</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="../../assets/img/projects/portfolio/actions.webp" width="1440" height="900" loading="lazy" alt="GitHub Actions">
+                <figcaption>GitHub Actions: the daily video routine</figcaption>
+              </figure>
+            </li>
+          </ul>
+
+          <p><a class="button button-primary" data-goatcounter-click="case-portfolio-github" data-goatcounter-title="Código do portfólio" href="https://github.com/GabrielCaladow/Portfolio" target="_blank" rel="noopener noreferrer">View the code on GitHub</a></p>
+        </section>
+
+        <section id="aprendizado" aria-labelledby="aprendizado-titulo">
+          <h2 id="aprendizado-titulo">What I learned</h2>
+          <p><strong>Planning before coding saves time.</strong> The research into what recruiters want to see, the palette, and the references all came before the first line of code. Because of that, each section was built once instead of being redone over and over.</p>
+          <p><strong>Simple is technical, too.</strong> Skipping frameworks and dependencies makes the site more secure and faster.</p>
+          <p><strong>UI and UX are essential.</strong> The user experience matters just as much as the technical side.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

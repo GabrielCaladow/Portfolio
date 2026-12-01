@@ -92,6 +92,41 @@
   transform: rotate(-12deg);
 }
 
+/* Pílula de idioma: os dois idiomas à vista, o atual aceso em coral.*/
+.lang-switch {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+}
+
+.lang-option {
+  display: grid;
+  place-items: center;
+  min-width: 36px;
+  height: 32px;
+  padding: 0 8px;
+  border-radius: 9px;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+a.lang-option:hover,
+a.lang-option:focus-visible {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.lang-option[aria-current="true"] {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
 .theme-toggle .icon-sun,
 :root[data-theme="dark"] .theme-toggle .icon-moon {
   display: none;
@@ -151,6 +186,16 @@
     height: 36px;
   }
 
+  .lang-switch {
+    padding: 2px;
+  }
+
+  .lang-option {
+    min-width: 28px;
+    height: 30px;
+    padding: 0 4px;
+  }
+
   .header-cta {
     padding: 0 12px;
   }
@@ -169,6 +214,27 @@
 @media (max-width: 480px) {
   .header-cta {
     display: none;
+  }
+
+  /* Logo, menu, idioma e tema precisam caber em 360 px, inclusive no header flutuante,
+     que tem borda e respiro dos lados. Cada peça encolhe um pouco. */
+  .nav-link {
+    padding: 0 4px;
+  }
+
+  .lang-option {
+    min-width: 26px;
+  }
+
+  .theme-toggle {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+@media (max-width: 374px) {
+  .nav-link {
+    padding: 0 3px;
   }
 }
 
