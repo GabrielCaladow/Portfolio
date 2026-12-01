@@ -7,6 +7,8 @@
   <title>Gabriel Calado · Portfolio</title>
   <meta name="description" content="Portfolio of Gabriel Calado, a Computer Science student at CESAR School who builds products with AI.">
   <meta name="author" content="Gabriel Calado">
+  <!-- Endereço oficial desta página, para o Google não contar cópias com outro endereço. -->
+  <link rel="canonical" href="https://gabrielcalado.com/en/">
   <!-- Versões do site em cada idioma, para o Google mostrar a certa. -->
   <link rel="alternate" hreflang="pt-BR" href="https://gabrielcalado.com/">
   <link rel="alternate" hreflang="en" href="https://gabrielcalado.com/en/">
@@ -33,6 +35,27 @@
   <script src="../assets/js/count.js" data-goatcounter="https://gabrielcalado.goatcounter.com/count" async></script>
   <script src="../assets/js/intro.js"></script>
   <script type="module" src="../assets/js/main.js"></script>
+  <!-- Dados estruturados (JSON-LD): dizem ao Google quem é a pessoa do site. É só dado, o navegador não executa. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://gabrielcalado.com/en/",
+    "inLanguage": "en",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Gabriel Calado",
+      "url": "https://gabrielcalado.com/",
+      "image": "https://gabrielcalado.com/assets/img/gabriel.webp",
+      "description": "Computer Science student at CESAR School who builds products with AI.",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "CESAR School", "url": "https://www.cesar.school/" },
+      "sameAs": [
+        "https://github.com/GabrielCaladow",
+        "https://www.linkedin.com/in/gabrielcalado-tech/"
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Skip to content</a>

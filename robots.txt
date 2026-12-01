@@ -1,0 +1,5 @@
+# Libera o site inteiro para os buscadores e diz onde está o mapa das páginas.
+User-agent: *
+Allow: /
+
+Sitemap: https://gabrielcalado.com/sitemap.xml
