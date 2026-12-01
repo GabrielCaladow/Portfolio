@@ -1,9 +1,3 @@
-# Quem abre a página inicial com o navegador em inglês vai para a versão em inglês.
-# O "!" é necessário porque existe um index.html em "/": sem ele, a regra seria ignorada.
-# Quem clica em PT ou EN grava o cookie nf_lang (assets/js/lang.js), que o Netlify usa no lugar do idioma do navegador.
-# Só a página inicial redireciona: link direto para um case abre no idioma do link.
-/  /en/  302!  Language=en
-
 # Endereço que não existe dentro de /en/ mostra o 404 em inglês. Os outros caem no /404.html.
 # Sem "!", a regra só vale quando não há arquivo no caminho: as páginas que existem continuam normais.
 /en/*  /en/404.html  404
