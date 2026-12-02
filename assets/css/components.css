@@ -311,6 +311,22 @@ a.lang-option:focus-visible {
 
 /* ---------- Hero ---------- */
 
+/* "Boa noite, eu sou o" acima do nome: frase leve com a saudação forte em coral,
+   o mesmo contraste de peso da faixa de ferramentas. Fica menor que o nome para não disputar com ele. */
+.hero-greeting {
+  margin-bottom: 4px;
+  color: var(--color-muted);
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.hero-greeting b {
+  color: var(--color-accent-text);
+  font-weight: 800;
+}
+
 .hero-title {
   margin-bottom: 18px;
   font-size: clamp(2.75rem, 7vw, 4.25rem);
