@@ -1347,10 +1347,122 @@ a.lang-option:focus-visible {
 
 /* ---------- Rodapé ---------- */
 
-.site-footer a {
-  color: var(--color-text);
-  text-decoration-color: var(--color-accent);
+/* Faixa navy com texto cream, para o fim da página ficar marcado.
+   No tema escuro o fundo do site já é navy, então a faixa se inverte: cream com texto navy. */
+.site-footer {
+  --footer-bg: var(--navy);
+  --footer-text: var(--cream);
+  --footer-muted: #d8d6b4;
+  --footer-line: rgb(255 253 208 / 16%);
+  --footer-hover: var(--coral);
+  --footer-chip: rgb(255 253 208 / 8%);
+  --footer-chip-line: rgb(255 253 208 / 18%);
+  background: var(--footer-bg);
+  color: var(--footer-text);
+}
+
+:root[data-theme="dark"] .site-footer {
+  --footer-bg: var(--cream);
+  --footer-text: var(--navy);
+  --footer-muted: #3b3b7a;
+  --footer-line: rgb(0 0 128 / 14%);
+  --footer-hover: #c43e14;
+  --footer-chip: rgb(0 0 128 / 6%);
+  --footer-chip-line: rgb(0 0 128 / 16%);
+}
+
+/* A assinatura repete a tela de abertura: "Gabriel Calado" com o ponto coral. */
+.footer-name {
+  color: var(--footer-text);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.footer-tag {
+  max-width: 38ch;
+  margin-top: 10px;
+  color: var(--footer-muted);
+}
+
+.footer-social {
+  display: flex;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-social a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--footer-chip-line);
+  border-radius: 12px;
+  background: var(--footer-chip);
+  color: var(--footer-text);
+  transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.15s;
+}
+
+.footer-social a:hover {
+  border-color: var(--coral);
+  background: var(--coral);
+  color: var(--navy);
+  transform: translateY(-2px);
+}
+
+.footer-social .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 32px;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.footer-nav a,
+.footer-top {
+  color: var(--footer-text);
+  text-decoration: none;
+}
+
+.footer-nav a:hover,
+.footer-top:hover {
+  color: var(--footer-hover);
+}
+
+.footer-bottom p {
+  color: var(--footer-muted);
+  font-size: 0.8rem;
+}
+
+.footer-bottom p a {
+  color: var(--footer-text);
+  text-decoration-color: var(--coral);
   text-underline-offset: 3px;
+}
+
+.footer-top {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-social a {
+    transition: none;
+  }
+
+  .footer-social a:hover {
+    transform: none;
+  }
 }
 
 /* ---------- Tela de abertura (intro.js) ---------- */
