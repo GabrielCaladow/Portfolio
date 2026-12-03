@@ -1355,8 +1355,6 @@ a.lang-option:focus-visible {
   --footer-muted: #d8d6b4;
   --footer-line: rgb(255 253 208 / 16%);
   --footer-hover: var(--coral);
-  --footer-chip: rgb(255 253 208 / 8%);
-  --footer-chip-line: rgb(255 253 208 / 18%);
   background: var(--footer-bg);
   color: var(--footer-text);
 }
@@ -1367,8 +1365,6 @@ a.lang-option:focus-visible {
   --footer-muted: #3b3b7a;
   --footer-line: rgb(0 0 128 / 14%);
   --footer-hover: #c43e14;
-  --footer-chip: rgb(0 0 128 / 6%);
-  --footer-chip-line: rgb(0 0 128 / 16%);
 }
 
 /* A assinatura repete a tela de abertura: "Gabriel Calado" com o ponto coral. */
@@ -1393,28 +1389,64 @@ a.lang-option:focus-visible {
   list-style: none;
 }
 
+.footer-social {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Cada botão com o nome e a cor da própria rede, para chamar atenção no fim da página.
+   Os tons foram escolhidos para o texto branco ter contraste de pelo menos 4,5:1. */
 .footer-social a {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--footer-chip-line);
-  border-radius: 12px;
-  background: var(--footer-chip);
-  color: var(--footer-text);
-  transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 52px;
+  padding: 0 22px;
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 14px;
+  background: var(--brand);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 18%);
+  transition: transform 0.15s, box-shadow 0.15s, filter 0.15s;
 }
 
 .footer-social a:hover {
-  border-color: var(--coral);
-  background: var(--coral);
-  color: var(--navy);
-  transform: translateY(-2px);
+  filter: brightness(1.12);
+  box-shadow: 0 10px 24px rgb(0 0 0 / 26%);
+  transform: translateY(-3px);
 }
 
 .footer-social .icon {
-  width: 20px;
-  height: 20px;
+  width: 22px;
+  height: 22px;
+}
+
+.footer-social-linkedin {
+  --brand: #0a66c2;
+}
+
+.footer-social-github {
+  --brand: #24292f;
+}
+
+/* O vermelho puro do YouTube (#ff0000) não dá contraste com texto branco; este tom fica perto e passa. */
+.footer-social-youtube {
+  --brand: #e60000;
+}
+
+/* No celular os botões não cabem numa linha: eles esticam para ocupar a largura, sem buraco no fim. */
+@media (max-width: 760px) {
+  .footer-social,
+  .footer-social li {
+    flex: 1 1 auto;
+  }
+
+  .footer-social a {
+    justify-content: center;
+    width: 100%;
+  }
 }
 
 .footer-nav {
