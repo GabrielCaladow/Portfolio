@@ -3,8 +3,6 @@ const EN = document.documentElement.lang.startsWith("en");
 const COPIED = EN ? "Email copied! Just paste it." : "E-mail copiado! É só colar.";
 const COPY_BELOW = EN ? "Copy the address below" : "Copie o endereço abaixo";
 
-// Jeito antigo de copiar, para navegadores que bloqueiam a API da área de transferência:
-// seleciona o texto na tela e pede a cópia da seleção.
 function copyBySelection(node) {
   const range = document.createRange();
   range.selectNodeContents(node);
@@ -25,8 +23,6 @@ async function copy(text, node) {
   }
 }
 
-// Muita gente não tem um app de e-mail configurado, e aí o mailto: não abre nada.
-// Por isso o clique também copia o endereço e avisa na tela. Quem tem o app, vê ele abrir.
 export function initContact() {
   document.querySelectorAll("[data-copy-email]").forEach((link) => {
     const label = link.querySelector(".contact-email-label");
