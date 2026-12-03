@@ -1497,6 +1497,8 @@ a.lang-option:focus-visible {
   place-items: center;
   background: var(--color-bg);
   color: var(--color-text);
+  /* A tela entra no <html>, fora do <body>, e não herda a fonte dele: sem isto o nome sai em Times. */
+  font-family: var(--font-sans);
   visibility: visible;
   animation: intro-lift 0.6s cubic-bezier(0.7, 0, 0.3, 1) 1.9s forwards;
 }
