@@ -215,6 +215,13 @@
   font-size: 0.9rem;
 }
 
+/* Fim do case: o botão de volta fica no centro, com respiro depois do último texto. */
+.case-end {
+  display: flex;
+  justify-content: center;
+  margin-top: 72px;
+}
+
 @media (max-width: 760px) {
   .case-body {
     grid-template-columns: 1fr;
